@@ -1,0 +1,24 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- Картинка для Coffee Like -->
+    <ImageView
+        android:id="@+id/placeImage"
+        android:layout_width="match_parent"
+        android:layout_height="327dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/coffeelike" />
+
+    <!-- Описание для Coffee Like -->
+    <TextView
+        android:id="@+id/placeDescription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Уютное место для кофе и встреч с друзьями."
+        android:textSize="16sp"
+        android:layout_gravity="center"
+        android:layout_marginTop="16dp"/>
+</FrameLayout>
+
